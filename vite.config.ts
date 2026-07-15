@@ -55,5 +55,6 @@ export default defineConfig(async () => {
         config: localBindingConfig,
       }),
     ],
+    base: '/site/',
   };
 });
