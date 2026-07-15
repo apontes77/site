@@ -293,7 +293,7 @@ export default function Home() {
             </div>
             <div className="portrait-wrap reveal delay-one">
               <div className="portrait-frame">
-                <img src="/alexandre-portrait.jpeg" alt={content.portraitAlt} width="576" height="576" />
+                <img src={`${import.meta.env.BASE_URL}alexandre-portrait.jpeg`} alt={content.portraitAlt} width="576" height="576" />
               </div>
               <p className="portrait-caption"><span>{content.stackLabel}</span>{content.stack.join(" · ")}</p>
             </div>
